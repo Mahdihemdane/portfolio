@@ -1,0 +1,204 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 4 0 R /F2 5 0 R >> >> /Contents 6 0 R >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding >>
+endobj
+6 0 obj
+<< /Length 7182 >>
+stream
+0.945 0.961 0.976 rg
+0 0 185 842 re f
+0.145 0.388 0.922 rg
+0 834 595 8 re f
+0.059 0.090 0.165 rg
+BT /F2 11 Tf 20 797 Td (CONTACT) Tj ET
+0.145 0.388 0.922 RG
+1.2 w 20 791 m 165 791 l S
+0.200 0.255 0.333 rg
+BT /F1 8.5 Tf 20 775 Td (Ariana, Tunisia) Tj ET
+BT /F1 8.5 Tf 20 761 Td (+216 58 146 031) Tj ET
+BT /F1 8.5 Tf 20 747 Td (mahdihmd11@gmail.com) Tj ET
+BT /F1 8.5 Tf 20 733 Td (linkedin.com/in/mahdi-hemdane1) Tj ET
+0.059 0.090 0.165 rg
+BT /F2 11 Tf 20 705 Td (SKILLS) Tj ET
+0.145 0.388 0.922 RG
+1.2 w 20 699 m 165 699 l S
+0.059 0.090 0.165 rg
+BT /F2 8.5 Tf 20 683 Td (SQL:) Tj ET
+0.200 0.255 0.333 rg
+BT /F1 8.2 Tf 24 672 Td (PostgreSQL, MySQL) Tj ET
+0.059 0.090 0.165 rg
+BT /F2 8.5 Tf 20 658 Td (NoSQL:) Tj ET
+0.200 0.255 0.333 rg
+BT /F1 8.2 Tf 24 647 Td (MongoDB, Redis) Tj ET
+0.059 0.090 0.165 rg
+BT /F2 8.5 Tf 20 633 Td (Languages:) Tj ET
+0.200 0.255 0.333 rg
+BT /F1 8.2 Tf 24 622 Td (Python, Java, JS/TS) Tj ET
+0.059 0.090 0.165 rg
+BT /F2 8.5 Tf 20 608 Td (Frontend:) Tj ET
+0.200 0.255 0.333 rg
+BT /F1 8.2 Tf 24 597 Td (React.js, Vue.js, Next.js) Tj ET
+0.059 0.090 0.165 rg
+BT /F2 8.5 Tf 20 583 Td (Backend:) Tj ET
+0.200 0.255 0.333 rg
+BT /F1 8.2 Tf 24 572 Td (Spring Boot, FastAPI, Node) Tj ET
+0.059 0.090 0.165 rg
+BT /F2 8.5 Tf 20 558 Td (Data flows:) Tj ET
+0.200 0.255 0.333 rg
+BT /F1 8.2 Tf 24 547 Td (Kafka, OCR pipelines) Tj ET
+0.059 0.090 0.165 rg
+BT /F2 8.5 Tf 20 533 Td (APIs:) Tj ET
+0.200 0.255 0.333 rg
+BT /F1 8.2 Tf 24 522 Td (REST, Swagger/OpenAPI) Tj ET
+0.059 0.090 0.165 rg
+BT /F2 8.5 Tf 20 508 Td (Cloud:) Tj ET
+0.200 0.255 0.333 rg
+BT /F1 8.2 Tf 24 497 Td (AWS, Docker, Kubernetes) Tj ET
+0.059 0.090 0.165 rg
+BT /F2 8.5 Tf 20 483 Td (CI/CD:) Tj ET
+0.200 0.255 0.333 rg
+BT /F1 8.2 Tf 24 472 Td (Git, GitHub Actions) Tj ET
+0.059 0.090 0.165 rg
+BT /F2 8.5 Tf 20 458 Td (Security:) Tj ET
+0.200 0.255 0.333 rg
+BT /F1 8.2 Tf 24 447 Td (SonarQube, Trivy, Keycloak) Tj ET
+0.059 0.090 0.165 rg
+BT /F2 8.5 Tf 20 433 Td (Monitoring:) Tj ET
+0.200 0.255 0.333 rg
+BT /F1 8.2 Tf 24 422 Td (Prometheus, Grafana) Tj ET
+0.059 0.090 0.165 rg
+BT /F2 8.5 Tf 20 408 Td (AI:) Tj ET
+0.200 0.255 0.333 rg
+BT /F1 8.2 Tf 24 397 Td (Hugging Face, Predictive) Tj ET
+0.059 0.090 0.165 rg
+BT /F2 8.5 Tf 20 383 Td (ERP/CMS:) Tj ET
+0.200 0.255 0.333 rg
+BT /F1 8.2 Tf 24 372 Td (Odoo 15, WordPress, HubSpot) Tj ET
+0.059 0.090 0.165 rg
+BT /F2 11 Tf 20 348 Td (LANGUAGES) Tj ET
+0.145 0.388 0.922 RG
+1.2 w 20 342 m 165 342 l S
+0.200 0.255 0.333 rg
+BT /F1 8.5 Tf 20 326 Td (Arabic: Native) Tj ET
+BT /F1 8.5 Tf 20 313 Td (French: Fluent) Tj ET
+BT /F1 8.5 Tf 20 300 Td (English: Fluent) Tj ET
+0.059 0.090 0.165 rg
+BT /F2 11 Tf 20 275 Td (INTERESTS) Tj ET
+0.145 0.388 0.922 RG
+1.2 w 20 269 m 165 269 l S
+0.200 0.255 0.333 rg
+BT /F1 8.5 Tf 20 253 Td (Football, Cooking,) Tj ET
+BT /F1 8.5 Tf 20 241 Td (Volunteering, Table tennis) Tj ET
+0.059 0.090 0.165 rg
+BT /F2 22 Tf 205 794 Td (MAHDI HEMDANE) Tj ET
+0.145 0.388 0.922 rg
+BT /F2 10 Tf 205 776 Td (Software Engineer | Full Stack Developer | DevOps Enthusiast) Tj ET
+0.796 0.835 0.882 RG
+0.8 w 205 766 m 575 766 l S
+0.059 0.090 0.165 rg
+BT /F2 11 Tf 205 748 Td (PROFILE) Tj ET
+0.145 0.388 0.922 RG
+1 w 205 743 m 575 743 l S
+0.200 0.255 0.333 rg
+BT /F1 8.6 Tf 205 730 Td (Recently graduated Software Engineer with strong SQL, Python, Java and) Tj ET
+BT /F1 8.6 Tf 205 718.5 Td (relational database fundamentals, hands-on experience with event-driven data) Tj ET
+BT /F1 8.6 Tf 205 707 Td (flows \(Kafka\), OCR pipelines and API integration, and a genuine interest in) Tj ET
+BT /F1 8.6 Tf 205 695.5 Td (modern data platforms, DevOps automation and cloud analytics. Analytical,) Tj ET
+BT /F1 8.6 Tf 205 684 Td (curious and quick to learn; used to working remotely with clients.) Tj ET
+0.059 0.090 0.165 rg
+BT /F2 11 Tf 205 664.5 Td (EDUCATION & DEGREES) Tj ET
+0.145 0.388 0.922 RG
+1 w 205 659.5 m 575 659.5 l S
+0.059 0.090 0.165 rg
+BT /F2 9.2 Tf 205 645.5 Td (Engineering Degree in Software Engineering) Tj ET
+0.145 0.388 0.922 rg
+BT /F2 8.5 Tf 517 645.5 Td (2023 - 2026) Tj ET
+0.278 0.333 0.412 rg
+BT /F1 8.4 Tf 213 634.5 Td (SESAME University, Tunis) Tj ET
+0.059 0.090 0.165 rg
+BT /F2 9.2 Tf 205 621.5 Td (Bachelor's Degree in Software Engineering) Tj ET
+0.145 0.388 0.922 rg
+BT /F2 8.5 Tf 517 621.5 Td (2020 - 2023) Tj ET
+0.278 0.333 0.412 rg
+BT /F1 8.4 Tf 213 610.5 Td (ISI Mahdia, Tunisia) Tj ET
+0.059 0.090 0.165 rg
+BT /F2 9.2 Tf 205 597.5 Td (Baccalaureate in Computer Science) Tj ET
+0.145 0.388 0.922 rg
+BT /F2 8.5 Tf 517 597.5 Td (2019) Tj ET
+0.278 0.333 0.412 rg
+BT /F1 8.4 Tf 213 586.5 Td (Tunisia) Tj ET
+0.059 0.090 0.165 rg
+BT /F2 11 Tf 205 569.5 Td (PROFESSIONAL EXPERIENCE) Tj ET
+0.145 0.388 0.922 RG
+1 w 205 564.5 m 575 564.5 l S
+0.059 0.090 0.165 rg
+BT /F2 9 Tf 205 550.5 Td (Fullstack & DevSecOps Intern - Vertex Vision Ltd, Tunis) Tj ET
+0.145 0.388 0.922 rg
+BT /F2 8 Tf 499 550.5 Td (Feb 2026 - Jul 2026) Tj ET
+0.200 0.255 0.333 rg
+BT /F1 8.2 Tf 211 538.5 Td (- Event-driven data flows with Apache Kafka and Redis caching between) Tj ET
+BT /F1 8.2 Tf 217 528 Td (microservices.) Tj ET
+BT /F1 8.2 Tf 211 517.5 Td (- Python \(FastAPI\) microservices with OCR pipelines exposed through REST) Tj ET
+BT /F1 8.2 Tf 217 507 Td (APIs.) Tj ET
+BT /F1 8.2 Tf 211 496.5 Td (- Data modeling and queries in PostgreSQL \(JPA/Hibernate\) and MongoDB for) Tj ET
+BT /F1 8.2 Tf 217 486 Td (medical records.) Tj ET
+BT /F1 8.2 Tf 211 475.5 Td (- Docker containerization of 9 services and automated deployments.) Tj ET
+0.059 0.090 0.165 rg
+BT /F2 9 Tf 205 460 Td (Academic Project: E-Health MedInsight - SESAME University) Tj ET
+0.145 0.388 0.922 rg
+BT /F2 8 Tf 499 460 Td (2025) Tj ET
+0.200 0.255 0.333 rg
+BT /F1 8.2 Tf 211 448 Td (- AI predictive analysis module forecasting hospital readmissions.) Tj ET
+BT /F1 8.2 Tf 211 437.5 Td (- AWS and Kubernetes deployment, GitHub Actions CI/CD, Prometheus/Grafana) Tj ET
+BT /F1 8.2 Tf 217 427 Td (monitoring, Swagger docs.) Tj ET
+0.059 0.090 0.165 rg
+BT /F2 9 Tf 205 411.5 Td (Frontend Engineer Intern - Capgemini / Altran Telnet, Tunis) Tj ET
+0.145 0.388 0.922 rg
+BT /F2 8 Tf 499 411.5 Td (Jul 2025 - Sep 2025) Tj ET
+0.200 0.255 0.333 rg
+BT /F1 8.2 Tf 211 399.5 Td (- Developed modern React.js interfaces and designed APIs connecting to) Tj ET
+BT /F1 8.2 Tf 217 389 Td (Hugging Face generative AI models.) Tj ET
+0.059 0.090 0.165 rg
+BT /F2 9 Tf 205 373.5 Td (Freelance Developer - Remote \(France & Tunisia\)) Tj ET
+0.145 0.388 0.922 rg
+BT /F2 8 Tf 499 373.5 Td (2023 - 2026) Tj ET
+0.200 0.255 0.333 rg
+BT /F1 8.2 Tf 211 361.5 Td (- Integrated HubSpot CRM and Mailchimp into client websites and) Tj ET
+BT /F1 8.2 Tf 217 351 Td (applications.) Tj ET
+BT /F1 8.2 Tf 211 340.5 Td (- Delivered web apps with registration, invoicing and certification) Tj ET
+BT /F1 8.2 Tf 217 330 Td (autonomously \(CoDiT, Diarifood, Datanalyse\).) Tj ET
+0.059 0.090 0.165 rg
+BT /F2 9 Tf 205 314.5 Td (ERP & E-Invoicing Intern - Quest SARL \(Qweeby\), Tunisia) Tj ET
+0.145 0.388 0.922 rg
+BT /F2 8 Tf 499 314.5 Td (Feb 2023 - Jun 2023) Tj ET
+0.200 0.255 0.333 rg
+BT /F1 8.2 Tf 211 302.5 Td (- E-invoicing module compliant with tax rules; Odoo 15 sales, invoicing and) Tj ET
+BT /F1 8.2 Tf 217 292 Td (order modules customization.) Tj ET
+endstream
+endobj
+xref
+0 7
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000251 00000 n 
+0000000348 00000 n 
+0000000450 00000 n 
+trailer
+<< /Size 7 /Root 1 0 R >>
+startxref
+7684
+%%EOF

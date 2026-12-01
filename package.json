@@ -1,0 +1,26 @@
+{
+  "name": "mahdi-hemdane-portfolio",
+  "version": "1.0.0",
+  "description": "Premium 3D Developer Portfolio for Mahdi Hemdane - Software Engineer, Full Stack Developer & DevOps Specialist",
+  "main": "serve.js",
+  "scripts": {
+    "start": "node serve.js",
+    "dev": "node serve.js",
+    "preview": "node serve.js"
+  },
+  "keywords": [
+    "portfolio",
+    "threejs",
+    "react",
+    "vue",
+    "microfrontend",
+    "fullstack",
+    "devops",
+    "spring-boot",
+    "docker",
+    "kubernetes"
+  ],
+  "author": "Mahdi Hemdane <mahdihmd11@gmail.com>",
+  "license": "MIT",
+  "dependencies": {}
+}

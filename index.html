@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mahdi Hemdane | Software Engineer • Full Stack Developer • DevOps</title>
+  
+  <!-- SEO & Social Meta Tags -->
+  <meta name="description" content="Premium 3D Developer Portfolio of Mahdi Hemdane - Software Engineer, Full Stack Developer, and DevOps Specialist skilled in React, Spring Boot, Docker, Kubernetes, and Odoo ERP.">
+  <meta name="keywords" content="Mahdi Hemdane, Software Engineer, Full Stack Developer, DevOps, Spring Boot, React, Docker, Kubernetes, Kafka, FastAPI, Tunisia, Portfolio">
+  <meta name="author" content="Mahdi Hemdane">
+  <meta name="theme-color" content="#080B14">
+
+  <!-- Open Graph / Facebook -->
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://mahdihemdane.dev/">
+  <meta property="og:title" content="Mahdi Hemdane | Software Engineer & DevOps Enthusiast">
+  <meta property="og:description" content="Building scalable applications, automating workflows, and transforming ideas into digital solutions.">
+
+  <!-- Twitter Card -->
+  <meta property="twitter:card" content="summary_large_image">
+  <meta property="twitter:title" content="Mahdi Hemdane | Software Engineer & DevOps Enthusiast">
+  <meta property="twitter:description" content="Building scalable applications, automating workflows, and transforming ideas into digital solutions.">
+
+  <!-- Google Fonts: Space Grotesk, Inter, JetBrains Mono -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            brand: {
+              dark: '#080B14',
+              blue: '#3867FF',
+              purple: '#8B5CF6',
+              cyan: '#00F0FF'
+            }
+          },
+          fontFamily: {
+            heading: ['Space Grotesk', 'sans-serif'],
+            body: ['Inter', 'sans-serif'],
+            mono: ['JetBrains Mono', 'monospace']
+          }
+        }
+      }
+    }
+  </script>
+
+  <!-- Custom Stylesheet -->
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body class="bg-[#080B14] text-gray-100 antialiased selection:bg-[#3867FF]/30 selection:text-cyan-200">
+
+  <!-- React 18 Application Root -->
+  <div id="root">
+    <!-- Fallback Loading Indicator while scripts load -->
+    <div class="min-h-screen flex flex-col items-center justify-center p-6 bg-[#080B14] text-center">
+      <div class="w-16 h-16 rounded-2xl bg-gradient-to-tr from-[#3867FF] to-[#8B5CF6] flex items-center justify-center text-white font-black text-2xl animate-pulse mb-6 shadow-xl shadow-[#3867FF]/30">
+        MH
+      </div>
+      <h1 class="text-xl font-bold font-heading text-white">MAHDI HEMDANE</h1>
+      <p class="text-xs font-mono text-cyan-400 mt-2">Loading 3D WebGL Portfolio & DevOps Simulator...</p>
+      <div class="mt-4 w-48 h-1 bg-white/10 rounded-full overflow-hidden">
+        <div class="h-full bg-gradient-to-r from-[#3867FF] via-[#00F0FF] to-[#8B5CF6] animate-[pulseGlow_2s_infinite]"></div>
+      </div>
+    </div>
+  </div>
+
+  <noscript>
+    <div class="p-8 text-center text-white bg-red-900/50 m-4 rounded-xl">
+      JavaScript is required to experience Mahdi Hemdane's 3D Interactive Portfolio.
+    </div>
+  </noscript>
+
+  <!-- 1. Third-Party Vendor Libraries via Resilient Dual CDN Strategy -->
+  <!-- React & ReactDOM 18 -->
+  <script src="https://unpkg.com/react@18/umd/react.production.min.js" onerror="this.onerror=null;this.src='https://cdn.jsdelivr.net/npm/react@18/umd/react.production.min.js'"></script>
+  <script src="https://unpkg.com/react-dom@18/umd/react-dom.production.min.js" onerror="this.onerror=null;this.src='https://cdn.jsdelivr.net/npm/react-dom@18/umd/react-dom.production.min.js'"></script>
+
+  <!-- Three.js (r128) for 3D Cybernetic Scene -->
+  <script src="https://unpkg.com/three@0.128.0/build/three.min.js" onerror="this.onerror=null;this.src='https://cdn.jsdelivr.net/npm/three@0.128.0/build/three.min.js'"></script>
+
+  <!-- Vue.js 3 for Decoupled Micro-Frontend Module -->
+  <script src="https://unpkg.com/vue@3/dist/vue.global.prod.js" onerror="this.onerror=null;this.src='https://cdn.jsdelivr.net/npm/vue@3/dist/vue.global.prod.js'"></script>
+
+  <!-- GSAP for Smooth Animation Sequencing -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js" onerror="this.onerror=null;this.src='https://cdn.jsdelivr.net/npm/gsap@3.12.2/dist/gsap.min.js'"></script>
+
+  <!-- 2. Application Scripts (Order-dependent) -->
+  <script src="assets/js/sound-effects.js"></script>
+  <script src="assets/js/data.js"></script>
+  <script src="assets/js/three-hero.js"></script>
+  <script src="assets/js/vue-microapp.js"></script>
+  <script src="assets/js/app.js"></script>
+
+</body>
+</html>

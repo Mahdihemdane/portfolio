@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mahdi Hemdane - Curriculum Vitae</title>
+  <style>
+    @page {
+      size: A4;
+      margin: 15mm;
+    }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      color: #1f2937;
+      line-height: 1.45;
+      margin: 0;
+      padding: 20px;
+      background: #f9fafb;
+    }
+    .cv-container {
+      max-width: 800px;
+      margin: 0 auto;
+      background: #ffffff;
+      padding: 30px;
+      border-radius: 8px;
+      box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+    }
+    .header {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      border-bottom: 2px solid #2563eb;
+      padding-bottom: 15px;
+      margin-bottom: 20px;
+    }
+    .name-title h1 {
+      margin: 0;
+      font-size: 26px;
+      color: #111827;
+      letter-spacing: -0.5px;
+    }
+    .name-title h2 {
+      margin: 4px 0 0 0;
+      font-size: 15px;
+      font-weight: 600;
+      color: #2563eb;
+    }
+    .contact-info {
+      text-align: right;
+      font-size: 12px;
+      color: #4b5563;
+    }
+    .contact-info div {
+      margin-bottom: 3px;
+    }
+    .section {
+      margin-bottom: 18px;
+    }
+    .section-title {
+      font-size: 13px;
+      font-weight: 700;
+      color: #1e3a8a;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+      border-bottom: 1px solid #e5e7eb;
+      padding-bottom: 4px;
+      margin-bottom: 8px;
+    }
+    .item {
+      margin-bottom: 10px;
+    }
+    .item-header {
+      display: flex;
+      justify-content: space-between;
+      font-weight: 600;
+      font-size: 13px;
+      color: #111827;
+    }
+    .item-sub {
+      font-size: 12px;
+      color: #4b5563;
+      margin-bottom: 4px;
+    }
+    .item ul {
+      margin: 4px 0 0 16px;
+      padding: 0;
+      font-size: 12px;
+      color: #374151;
+    }
+    .item li {
+      margin-bottom: 3px;
+    }
+    .skills-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 6px 16px;
+      font-size: 12px;
+      color: #374151;
+    }
+    @media print {
+      body {
+        background: #ffffff;
+        padding: 0;
+      }
+      .cv-container {
+        box-shadow: none;
+        padding: 0;
+      }
+      .no-print {
+        display: none;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="no-print" style="text-align: center; margin-bottom: 15px;">
+    <button onclick="window.print()" style="background: #2563eb; color: white; border: none; padding: 8px 16px; border-radius: 6px; font-weight: 600; cursor: pointer;">
+      🖨️ Print or Save as PDF
+    </button>
+  </div>
+
+  <div class="cv-container">
+    <div class="header">
+      <div class="name-title">
+        <h1>MAHDI HEMDANE</h1>
+        <h2>Software Engineer | Junior Data & DevOps Engineer</h2>
+      </div>
+      <div class="contact-info">
+        <div>📍 Ariana, Tunisia</div>
+        <div>📞 +216 58 146 031</div>
+        <div>✉️ mahdihmd11@gmail.com</div>
+        <div>🔗 linkedin.com/in/mahdi-hemdane1</div>
+      </div>
+    </div>
+
+    <div class="section">
+      <div class="section-title">Profile</div>
+      <p style="font-size: 12px; margin: 0; color: #374151; text-align: justify;">
+        Recently graduated Software Engineer with strong SQL, Python, Java and relational database fundamentals, hands-on experience with event-driven data flows (Kafka), OCR pipelines and API integration, and a genuine interest in modern data platforms, DevOps automation and cloud analytics. Analytical, curious and quick to learn; experienced working remotely with international clients.
+      </p>
+    </div>
+
+    <div class="section">
+      <div class="section-title">Education & Degrees</div>
+      <div class="item">
+        <div class="item-header">
+          <span>● Engineering Degree in Software Engineering</span>
+          <span>2023 – 2026</span>
+        </div>
+        <div class="item-sub">SESAME University, Tunis</div>
+      </div>
+      <div class="item">
+        <div class="item-header">
+          <span>● Bachelor's Degree in Software Engineering</span>
+          <span>2020 – 2023</span>
+        </div>
+        <div class="item-sub">ISI Mahdia, Tunisia</div>
+      </div>
+      <div class="item">
+        <div class="item-header">
+          <span>● Baccalaureate in Computer Science</span>
+          <span>2019</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="section">
+      <div class="section-title">Professional Experience</div>
+      <div class="item">
+        <div class="item-header">
+          <span>● Fullstack & DevSecOps Intern — Vertex Vision Ltd</span>
+          <span>Feb 2026 – Jul 2026</span>
+        </div>
+        <div class="item-sub">Tunis, Tunisia</div>
+        <ul>
+          <li>Event-driven data flows with Apache Kafka and Redis caching between microservices.</li>
+          <li>Python (FastAPI) microservices with OCR pipelines exposed through REST APIs.</li>
+          <li>Data modeling and queries in PostgreSQL (JPA/Hibernate) and MongoDB for medical records.</li>
+          <li>Docker containerization of 9 services and automated deployments.</li>
+        </ul>
+      </div>
+
+      <div class="item">
+        <div class="item-header">
+          <span>● Academic Project: E-Health MedInsight — SESAME University</span>
+          <span>2025</span>
+        </div>
+        <ul>
+          <li>AI predictive analysis module forecasting hospital readmissions.</li>
+          <li>AWS and Kubernetes deployment, GitHub Actions CI/CD, Prometheus/Grafana monitoring, Swagger documentation.</li>
+        </ul>
+      </div>
+
+      <div class="item">
+        <div class="item-header">
+          <span>● Frontend Engineer Intern — Capgemini / Altran Telnet</span>
+          <span>Jul 2025 – Sep 2025</span>
+        </div>
+        <ul>
+          <li>Designed APIs connecting an application to Hugging Face generative AI models.</li>
+          <li>Contributed to enterprise web application development with React.js.</li>
+        </ul>
+      </div>
+
+      <div class="item">
+        <div class="item-header">
+          <span>● Freelance Developer</span>
+          <span>2023 – 2026</span>
+        </div>
+        <div class="item-sub">Remote, France & Tunisia</div>
+        <ul>
+          <li>Integrated HubSpot and Mailchimp into client websites and applications.</li>
+          <li>Delivered web apps with registration, invoicing, and certification autonomously with clients (CoDiT, Diarifood, Datanalyse).</li>
+        </ul>
+      </div>
+
+      <div class="item">
+        <div class="item-header">
+          <span>● ERP & E-Invoicing Intern — Quest SARL (Qweeby)</span>
+          <span>Feb 2023 – Jun 2023</span>
+        </div>
+        <ul>
+          <li>E-invoicing module compliant with tax rules; Odoo sales, invoicing, and order modules customization.</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="section">
+      <div class="section-title">Skills</div>
+      <div class="skills-grid">
+        <div>• <strong>SQL:</strong> PostgreSQL, MySQL</div>
+        <div>• <strong>NoSQL:</strong> MongoDB, Redis</div>
+        <div>• <strong>Languages:</strong> Python, Java, JavaScript</div>
+        <div>• <strong>Data Flows:</strong> Kafka, OCR pipelines</div>
+        <div>• <strong>APIs:</strong> REST, FastAPI, Spring Boot, Swagger/OpenAPI</div>
+        <div>• <strong>Cloud & DevOps:</strong> AWS, Docker, Kubernetes</div>
+        <div>• <strong>CI/CD:</strong> Git, GitHub Actions</div>
+        <div>• <strong>Monitoring:</strong> Prometheus, Grafana</div>
+        <div>• <strong>AI:</strong> Hugging Face, predictive analysis</div>
+        <div>• <strong>ERP/CMS:</strong> Odoo 15, WordPress, HubSpot CRM</div>
+      </div>
+    </div>
+
+    <div class="section" style="margin-bottom: 0;">
+      <div class="section-title">Languages & Interests</div>
+      <div style="font-size: 12px; color: #374151;">
+        <strong>Languages:</strong> Arabic (Native), French (Fluent), English (Fluent)<br>
+        <strong>Interests:</strong> Football, Cooking, Volunteering, Table tennis
+      </div>
+    </div>
+  </div>
+</body>
+</html>
